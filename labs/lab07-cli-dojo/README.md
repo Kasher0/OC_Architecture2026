@@ -1,5 +1,5 @@
 # Lab 7 — CLI dojo
-Student: Zhanat Nurtas · Started: 21:43  · Finished: 22:14
+Student: Ashkeyev LKazhymurat · Started: 22:45  · Finished: 23:49
 
 | # | Challenge | Command | Time |
 |---|-----------|---------|------|
