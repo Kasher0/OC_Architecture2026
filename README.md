@@ -36,7 +36,7 @@
 
 ## Tool of the Week
 
-Week __ — `____` : [tools/____.md](tools/)
+Week 13 — `rsync` : [tools/rsync.write.up.md](tools/)
 
 ## Use of AI assistants
 
