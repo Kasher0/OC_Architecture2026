@@ -1,6 +1,6 @@
 # Lab 9 - The help-system scavenger hunt
 
-Arsen Yermakanov, CYB-5. Done with a partner Ashkeyev Kazhymurat CYB-5, 27 December 2026.
+Ashkeyev Kazhymurat, CYB-5. Done with a partner Arsen Yermakhanov, 27 December 2026.
 PowerShell 7.7.1 on the Windows 11 guest in UTM.
 
 
